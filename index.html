@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunung Geurutee Aceh Jaya</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: linear-gradient(to right, #0a4d68, #088395);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        nav {
+            background: #05bfdb;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .hero img {
+            width: 90%;
+            max-width: 900px;
+            border-radius: 10px;
+        }
+
+        .content {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background: #0a4d68;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Gunung Geurutee Aceh Jaya</h1>
+    <p>Keindahan Alam Aceh dari Ketinggian</p>
+</header>
+
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#lokasi">Lokasi</a>
+</nav>
+
+<section class="hero" id="galeri">
+    <img src="shutterstock_2419479833.webp" alt="Gunung Geurutee">
+</section>
+
+<div class="content">
+
+    <div class="card" id="tentang">
+        <h2>Tentang Gunung Geurutee</h2>
+        <p>
+            Gunung Geurutee merupakan salah satu destinasi wisata terkenal
+            di Aceh Jaya. Dari puncaknya, pengunjung dapat menikmati
+            pemandangan Samudera Hindia yang luas dan pulau-pulau kecil
+            yang indah. kalau anda dari  banda aceh ke Meulaboh. boleh
+            Mampir di kedai  sambil menikmati kopi atau mie aceh dengan
+            Pemandangan dari atas bukit melihat air laut dan pulau meudheun
+        </p>
+    </div>
+
+    <div class="card" id="lokasi">
+        <h2>Lokasi</h2>
+        <p>
+            Terletak di jalur Banda Aceh - Meulaboh, Kabupaten Aceh Jaya,
+            Provinsi Aceh.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Website Wisata Gunung Geurutee Aceh Jaya
+</footer>
+
+</body>
+</html>
+
+<section id="galeri">
+    <h2 style="text-align:center;">Galeri Gunung Geurutee</h2>
+
+    <div class="gallery">
+        <img src="3cd1f4fb109f7856cacab252e1fdb510.jpg" alt="Pemandangan Gunung Geurutee">
+        <img src="fromandroid-0114a8b54f198039711ce162de2e4f92.webp" alt="Laut dari Puncak Geurutee">
+        <img src="20171122-jalan-di-pegunungan-geurutee-2.jpg" alt="Jalan gunung gurutee">
+        <img src="3aemvopsr6t8ef6.jpeg" alt="Jalan gunung gurutee 2">
+    
+    </div>
+</section>
+
+<style>
+#galeri{
+    padding:40px 20px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:15px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+</style>
+
+<section id="info-cuaca">
+    <div class="card">
+        <h2>🌦 Informasi Cuaca Gunung Geurutee</h2>
+        <p id="cuaca">
+            Cuaca di kawasan Gunung Geurutee dapat berubah dengan cepat.
+            Sebelum melakukan perjalanan, disarankan memeriksa informasi
+            cuaca terbaru dari BMKG.
+        </p>
+
+        <p>
+            Kondisi yang sering terjadi:
+        </p>
+
+        <ul>
+            <li>☁️ Kabut tebal pada pagi dan malam hari</li>
+            <li>🌧 Hujan ringan hingga lebat saat musim hujan</li>
+            <li>💨 Angin kencang di beberapa titik puncak</li>
+            <li>👀 Jarak pandang berkurang saat cuaca buruk</li>
+        </ul>
+    </div>
+</section>
+
+<section id="peringatan">
+    <div class="card warning">
+        <h2>⚠️ Peringatan Keselamatan</h2>
+
+        <p>
+            Jalan lintas Gunung Geurutee merupakan jalur pegunungan yang
+            memiliki tikungan tajam, tanjakan curam, serta beberapa titik
+            rawan kecelakaan dan longsor. Pengendara diimbau untuk selalu
+            berhati-hati saat melintas.
+        </p>
+
+        <ul>
+            <li>🚗 Kurangi kecepatan di tikungan.</li>
+            <li>🚫 Jangan mendahului di tikungan atau tanjakan.</li>
+            <li>💡 Nyalakan lampu saat berkabut.</li>
+            <li>🛞 Pastikan rem dan ban kendaraan dalam kondisi baik.</li>
+            <li>🌧 Waspada saat hujan karena jalan menjadi licin.</li>
+            <li>⛰ Waspada terhadap potensi longsor dan batu jatuh.</li>
+            <li>📵 Hindari menggunakan ponsel saat mengemudi.</li>
+            <li>  Tekan Klakson saat melewati tikungan</li>
+        </ul>
+
+        <marquee>
+            ⚠️ HATI-HATI SAAT MELINTASI GUNUNG GEURUTEE • UTAMAKAN KESELAMATAN • PERIKSA KONDISI KENDARAAN SEBELUM BERANGKAT ⚠️
+        </marquee>
+    </div>
+</section>
+
+<style>
+.card{
+    background:#fff;
+    padding:20px;
+    margin:20px auto;
+    max-width:1000px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.warning{
+    border-left:6px solid #ff3b30;
+}
+
+.warning h2{
+    color:#d62828;
+}
+
+marquee{
+    margin-top:15px;
+    font-weight:bold;
+    color:#d62828;
+}
+</style>
